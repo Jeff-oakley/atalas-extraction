@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or the annotations, please cite the article below."
+title: "Code and expert annotations for: Expert Annotation Closes the Performance Gap between Small and Large Language Models for Materials Literature Extraction"
+type: software
+license: MIT
+repository-code: "https://github.com/Jeff-oakley/atalas-extraction"
+authors:
+  - family-names: James
+    given-names: Kayla
+    affiliation: "Interdisciplinary Materials Science, Vanderbilt University, Nashville, TN, USA"
+  - family-names: Zheng
+    given-names: Jessie
+    affiliation: "Department of Biological Science, Florida State University, Tallahassee, FL, USA"
+  - family-names: Kee
+    given-names: Joonyoung
+    affiliation: "Interdisciplinary Materials Science, Vanderbilt University, Nashville, TN, USA"
+  - family-names: He
+    given-names: Tanjin
+    affiliation: "Data Science and Learning Division, Argonne National Laboratory, Lemont, IL, USA"
+  - family-names: Zeng
+    given-names: Yan
+    affiliation: "Interdisciplinary Materials Science and Department of Mechanical Engineering, Vanderbilt University, Nashville, TN, USA"
+  - family-names: Ouyang
+    given-names: Bin
+    affiliation: "Interdisciplinary Materials Science and Department of Chemical and Biomolecular Engineering, Vanderbilt University, Nashville, TN, USA"
+preferred-citation:
+  type: article
+  title: "Expert Annotation Closes the Performance Gap between Small and Large Language Models for Materials Literature Extraction"
+  year: 2026
+  notes: "Manuscript submitted"
+  authors:
+    - family-names: James
+      given-names: Kayla
+    - family-names: Zheng
+      given-names: Jessie
+    - family-names: Kee
+      given-names: Joonyoung
+    - family-names: He
+      given-names: Tanjin
+    - family-names: Zeng
+      given-names: Yan
+    - family-names: Ouyang
+      given-names: Bin

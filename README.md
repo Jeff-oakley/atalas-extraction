@@ -13,6 +13,7 @@ prompts/                       system prompts (hea, perovskite, nfm; nfm is also
 src/                           dataset construction, training, inference, scoring, statistics
 figures/                       one folder per figure: notebook and the data it plots
 examples/reproduce.sh          the commands and settings used in the study, step by step
+CITATION.cff                   citation metadata (also read by GitHub and Zenodo)
 ```
 
 | Step | Script | Paper |
@@ -93,4 +94,28 @@ Code: MIT (see `LICENSE`). Annotations (`data/`): CC BY 4.0.
 
 ## Citation
 
-[to be added]
+If you use this code or the annotations, please cite:
+
+> Kayla James, Jessie Zheng, Joonyoung Kee, Tanjin He\*, Yan Zeng\*, Bin Ouyang\*.
+> **Expert Annotation Closes the Performance Gap between Small and Large Language Models for Materials Literature
+> Extraction.** Manuscript submitted (2026).
+
+<sub>\* Corresponding authors.</sub>
+
+1. Interdisciplinary Materials Science, Vanderbilt University, Nashville, TN, USA
+2. Department of Biological Science, Florida State University, Tallahassee, FL, USA
+3. Data Science and Learning Division, Argonne National Laboratory, Lemont, IL, USA
+4. Department of Mechanical Engineering, Vanderbilt University, Nashville, TN, USA
+5. Department of Chemical and Biomolecular Engineering, Vanderbilt University, Nashville, TN, USA
+
+Affiliations: K. James (1), J. Zheng (2), J. Kee (1), T. He (3), Y. Zeng (1, 4), B. Ouyang (1, 5).
+
+```bibtex
+@misc{james2026expert,
+  title  = {Expert Annotation Closes the Performance Gap between Small and Large Language Models
+            for Materials Literature Extraction},
+  author = {James, Kayla and Zheng, Jessie and Kee, Joonyoung and He, Tanjin and Zeng, Yan and Ouyang, Bin},
+  year   = {2026},
+  note   = {Manuscript submitted}
+}
+```

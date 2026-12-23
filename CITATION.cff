@@ -4,6 +4,9 @@ title: "Code and expert annotations for: Expert Annotation Closes the Performanc
 type: software
 license: MIT
 repository-code: "https://github.com/Jeff-oakley/atalas-extraction"
+doi: "10.5281/zenodo.25575249"
+version: "1.0.0"
+date-released: "2026-12-23"
 authors:
   - family-names: James
     given-names: Kayla

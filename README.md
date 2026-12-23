@@ -1,5 +1,7 @@
 # Expert annotation and compact LLMs for materials literature extraction
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25575249.svg)](https://doi.org/10.5281/zenodo.25575249)
+
 Code and annotations for the study "Expert Annotation Closes the Performance Gap between Small and Large Language
 Models for Materials Literature Extraction". The code builds the datasets from the released expert annotations,
 fine-tunes compact open-weight models with LoRA, runs extraction with fine-tuned, open-weight and closed models,
@@ -99,6 +101,8 @@ If you use this code or the annotations, please cite:
 > Kayla James, Jessie Zheng, Joonyoung Kee, Tanjin He\*, Yan Zeng\*, Bin Ouyang\*.
 > **Expert Annotation Closes the Performance Gap between Small and Large Language Models for Materials Literature
 > Extraction.** Manuscript submitted (2026).
+
+Code and annotations (v1.0.0): https://doi.org/10.5281/zenodo.25575249
 
 <sub>\* Corresponding authors.</sub>
 

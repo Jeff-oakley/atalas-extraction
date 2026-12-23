@@ -86,7 +86,7 @@ Predictions are JSONL files `results/<dataset>/<model>.jsonl` with one row per t
   response are left out with `score.py --skip-error-papers`, as in the paper.
 - **Claude models.** Claude Opus 5.5 and Claude Fable 5.1 were called through the Anthropic API with the same
   system prompt and the full paper text in one call per paper, adaptive thinking at high effort and no tools.
-  [Claude inference script to be added.]
+  Their predictions are scored with the same code as all other models.
 
 ## License
 

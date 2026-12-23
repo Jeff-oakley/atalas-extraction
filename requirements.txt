@@ -1,0 +1,13 @@
+# Versions used in the study (Python 3.12). Install PyTorch for your accelerator first
+# (the study used a PyTorch 2.10 build for Intel XPU).
+transformers==5.17.0
+peft==0.21.2
+safetensors==0.8.0
+huggingface_hub==1.31.0
+vllm==0.15.0            # Llama models; Qwen3.8-27B and gpt-oss-120b were run with vLLM 0.26
+openai==3.3.0           # endpoint inference and the Nemotron judge
+pandas==3.0.0
+openpyxl==3.1.5
+numpy==2.2.6
+matplotlib==3.10.8      # figures
+# optional: alcf-tokens (ALCF Inference Endpoints), chandra-ocr==0.2.0 (PDF to Markdown)

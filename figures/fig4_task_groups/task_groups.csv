@@ -1,0 +1,20 @@
+task_group,dataset,field
+Composition (record),HEA,record
+Composition (record),Perovskite,record
+Composition (record),NFM,record
+Structure,HEA,crystal_structure
+Structure,HEA,single_phase
+Structure,Perovskite,space_group
+Structure,NFM,phase
+Structure,NFM,space_group
+Method (category),HEA,methodology
+Method (category),HEA,synthesis_method
+Method (category),Perovskite,synthesis_method
+Method (category),NFM,synthesis_method
+Synthesis temperature,HEA,synthesis_temperature_C
+Synthesis temperature,Perovskite,highest_synthesis_temperature_C
+Synthesis temperature,Perovskite,sintering_temperature_C
+Synthesis temperature,Perovskite,multiple_synthesis_temperatures
+Synthesis temperature,NFM,synthesis_temperature_C
+Precursors,Perovskite,precursors
+Precursors,NFM,precursors

@@ -1,0 +1,153 @@
+dataset,field,model,precision,recall,f1,value_accuracy_on_found_samples,found_samples
+HEA,record,Llama-3.1-8B SFT,0.817,0.73,0.771,,
+HEA,methodology,Llama-3.1-8B SFT,0.769,0.688,0.726,0.942,138
+HEA,single_phase,Llama-3.1-8B SFT,0.675,0.606,0.639,0.826,138
+HEA,crystal_structure,Llama-3.1-8B SFT,0.698,0.624,0.659,0.855,138
+HEA,synthesis_temperature_C,Llama-3.1-8B SFT,0.642,0.436,0.519,0.667,51
+HEA,synthesis_method,Llama-3.1-8B SFT,0.787,0.704,0.743,0.964,138
+HEA,record,Llama-3.1-70B SFT,0.804,0.847,0.825,,
+HEA,methodology,Llama-3.1-70B SFT,0.779,0.82,0.799,0.969,160
+HEA,single_phase,Llama-3.1-70B SFT,0.698,0.739,0.718,0.874,159
+HEA,crystal_structure,Llama-3.1-70B SFT,0.714,0.751,0.732,0.887,160
+HEA,synthesis_temperature_C,Llama-3.1-70B SFT,0.53,0.449,0.486,0.636,55
+HEA,synthesis_method,Llama-3.1-70B SFT,0.739,0.778,0.758,0.919,160
+HEA,record,Qwen3.8-27B SFT,0.928,0.82,0.871,,
+HEA,methodology,Qwen3.8-27B SFT,0.892,0.783,0.834,0.955,155
+HEA,single_phase,Qwen3.8-27B SFT,0.861,0.761,0.808,0.929,154
+HEA,crystal_structure,Qwen3.8-27B SFT,0.819,0.72,0.766,0.877,155
+HEA,synthesis_temperature_C,Qwen3.8-27B SFT,0.655,0.487,0.559,0.655,58
+HEA,synthesis_method,Qwen3.8-27B SFT,0.898,0.794,0.843,0.968,155
+HEA,record,Llama-3.1-8B zero-shot,0.102,0.788,0.18,,
+HEA,methodology,Llama-3.1-8B zero-shot,0.094,0.725,0.166,0.919,149
+HEA,single_phase,Llama-3.1-8B zero-shot,0.087,0.676,0.154,0.858,148
+HEA,crystal_structure,Llama-3.1-8B zero-shot,0.08,0.614,0.141,0.779,149
+HEA,synthesis_temperature_C,Llama-3.1-8B zero-shot,0.032,0.295,0.058,0.489,47
+HEA,synthesis_method,Llama-3.1-8B zero-shot,0.105,0.688,0.183,0.872,149
+HEA,record,Llama-3.1-70B zero-shot,0.328,0.81,0.466,,
+HEA,methodology,Llama-3.1-70B zero-shot,0.308,0.762,0.439,0.941,153
+HEA,single_phase,Llama-3.1-70B zero-shot,0.317,0.766,0.449,0.947,152
+HEA,crystal_structure,Llama-3.1-70B zero-shot,0.29,0.693,0.409,0.856,153
+HEA,synthesis_temperature_C,Llama-3.1-70B zero-shot,0.131,0.321,0.186,0.463,54
+HEA,synthesis_method,Llama-3.1-70B zero-shot,0.308,0.693,0.427,0.856,153
+HEA,record,Qwen3.8-27B zero-shot,0.541,0.799,0.645,,
+HEA,methodology,Qwen3.8-27B zero-shot,0.527,0.767,0.625,0.96,151
+HEA,single_phase,Qwen3.8-27B zero-shot,0.52,0.771,0.621,0.967,150
+HEA,crystal_structure,Qwen3.8-27B zero-shot,0.484,0.714,0.577,0.894,151
+HEA,synthesis_temperature_C,Qwen3.8-27B zero-shot,0.209,0.308,0.249,0.49,49
+HEA,synthesis_method,Qwen3.8-27B zero-shot,0.471,0.688,0.559,0.861,151
+HEA,record,Claude Opus 5.5,0.45,0.889,0.598,,
+HEA,methodology,Claude Opus 5.5,0.418,0.825,0.555,0.929,168
+HEA,single_phase,Claude Opus 5.5,0.437,0.787,0.562,0.886,167
+HEA,crystal_structure,Claude Opus 5.5,0.424,0.767,0.546,0.863,168
+HEA,synthesis_temperature_C,Claude Opus 5.5,0.24,0.513,0.327,0.625,64
+HEA,synthesis_method,Claude Opus 5.5,0.452,0.82,0.583,0.923,168
+HEA,record,Claude Fable 5.1,0.461,0.878,0.605,,
+HEA,methodology,Claude Fable 5.1,0.419,0.799,0.55,0.91,166
+HEA,single_phase,Claude Fable 5.1,0.456,0.803,0.582,0.91,166
+HEA,crystal_structure,Claude Fable 5.1,0.409,0.746,0.528,0.849,166
+HEA,synthesis_temperature_C,Claude Fable 5.1,0.252,0.513,0.338,0.645,62
+HEA,synthesis_method,Claude Fable 5.1,0.445,0.788,0.569,0.898,166
+Perovskite,record,Llama-3.1-8B SFT,0.454,0.562,0.502,,
+Perovskite,space_group,Llama-3.1-8B SFT,0.352,0.431,0.388,0.754,521
+Perovskite,precursors,Llama-3.1-8B SFT,0.299,0.353,0.323,0.628,487
+Perovskite,highest_synthesis_temperature_C,Llama-3.1-8B SFT,0.443,0.479,0.46,0.825,561
+Perovskite,multiple_synthesis_temperatures,Llama-3.1-8B SFT,0.357,0.41,0.382,0.709,618
+Perovskite,sintering_temperature_C,Llama-3.1-8B SFT,0.272,0.358,0.309,0.671,222
+Perovskite,synthesis_method,Llama-3.1-8B SFT,0.413,0.516,0.459,0.913,676
+Perovskite,record,Llama-3.1-70B SFT,0.694,0.647,0.669,,
+Perovskite,space_group,Llama-3.1-70B SFT,0.565,0.531,0.548,0.771,628
+Perovskite,precursors,Llama-3.1-70B SFT,0.465,0.423,0.443,0.64,573
+Perovskite,highest_synthesis_temperature_C,Llama-3.1-70B SFT,0.583,0.558,0.57,0.834,646
+Perovskite,multiple_synthesis_temperatures,Llama-3.1-70B SFT,0.515,0.458,0.485,0.692,708
+Perovskite,sintering_temperature_C,Llama-3.1-70B SFT,0.609,0.55,0.578,0.824,278
+Perovskite,synthesis_method,Llama-3.1-70B SFT,0.634,0.594,0.613,0.909,781
+Perovskite,record,Qwen3.8-27B SFT,0.713,0.593,0.648,,
+Perovskite,space_group,Qwen3.8-27B SFT,0.594,0.47,0.525,0.765,561
+Perovskite,precursors,Qwen3.8-27B SFT,0.508,0.395,0.445,0.646,531
+Perovskite,highest_synthesis_temperature_C,Qwen3.8-27B SFT,0.603,0.52,0.558,0.828,606
+Perovskite,multiple_synthesis_temperatures,Qwen3.8-27B SFT,0.519,0.419,0.464,0.681,658
+Perovskite,sintering_temperature_C,Qwen3.8-27B SFT,0.605,0.442,0.511,0.767,240
+Perovskite,synthesis_method,Qwen3.8-27B SFT,0.65,0.543,0.592,0.908,715
+Perovskite,record,Llama-3.1-8B zero-shot,0.137,0.578,0.222,,
+Perovskite,space_group,Llama-3.1-8B zero-shot,0.084,0.432,0.141,0.718,549
+Perovskite,precursors,Llama-3.1-8B zero-shot,0.065,0.385,0.112,0.659,507
+Perovskite,highest_synthesis_temperature_C,Llama-3.1-8B zero-shot,0.091,0.408,0.148,0.68,579
+Perovskite,multiple_synthesis_temperatures,Llama-3.1-8B zero-shot,0.081,0.388,0.134,0.657,632
+Perovskite,sintering_temperature_C,Llama-3.1-8B zero-shot,0.1,0.31,0.151,0.561,230
+Perovskite,synthesis_method,Llama-3.1-8B zero-shot,0.113,0.479,0.183,0.828,692
+Perovskite,record,Llama-3.1-70B zero-shot,0.557,0.667,0.607,,
+Perovskite,space_group,Llama-3.1-70B zero-shot,0.497,0.448,0.471,0.664,616
+Perovskite,precursors,Llama-3.1-70B zero-shot,0.397,0.452,0.422,0.678,578
+Perovskite,highest_synthesis_temperature_C,Llama-3.1-70B zero-shot,0.403,0.491,0.443,0.72,658
+Perovskite,multiple_synthesis_temperatures,Llama-3.1-70B zero-shot,0.374,0.387,0.381,0.574,721
+Perovskite,sintering_temperature_C,Llama-3.1-70B zero-shot,0.443,0.445,0.444,0.67,276
+Perovskite,synthesis_method,Llama-3.1-70B zero-shot,0.517,0.57,0.542,0.858,794
+Perovskite,record,Qwen3.8-27B zero-shot,0.689,0.629,0.658,,
+Perovskite,space_group,Qwen3.8-27B zero-shot,0.529,0.48,0.503,0.742,590
+Perovskite,precursors,Qwen3.8-27B zero-shot,0.423,0.439,0.431,0.673,566
+Perovskite,highest_synthesis_temperature_C,Qwen3.8-27B zero-shot,0.563,0.535,0.549,0.823,628
+Perovskite,multiple_synthesis_temperatures,Qwen3.8-27B zero-shot,0.48,0.435,0.456,0.674,690
+Perovskite,sintering_temperature_C,Qwen3.8-27B zero-shot,0.582,0.476,0.524,0.747,265
+Perovskite,synthesis_method,Qwen3.8-27B zero-shot,0.63,0.567,0.597,0.893,759
+Perovskite,record,Claude Opus 5.5,0.591,0.752,0.662,,
+Perovskite,space_group,Claude Opus 5.5,0.545,0.53,0.537,0.687,703
+Perovskite,precursors,Claude Opus 5.5,0.346,0.479,0.402,0.639,651
+Perovskite,highest_synthesis_temperature_C,Claude Opus 5.5,0.501,0.628,0.557,0.836,726
+Perovskite,multiple_synthesis_temperatures,Claude Opus 5.5,0.417,0.472,0.443,0.624,809
+Perovskite,sintering_temperature_C,Claude Opus 5.5,0.523,0.536,0.53,0.686,325
+Perovskite,synthesis_method,Claude Opus 5.5,0.548,0.666,0.601,0.887,897
+Perovskite,record,Claude Fable 5.1,0.601,0.753,0.669,,
+Perovskite,space_group,Claude Fable 5.1,0.537,0.561,0.549,0.726,705
+Perovskite,precursors,Claude Fable 5.1,0.357,0.485,0.411,0.649,649
+Perovskite,highest_synthesis_temperature_C,Claude Fable 5.1,0.528,0.648,0.582,0.862,726
+Perovskite,multiple_synthesis_temperatures,Claude Fable 5.1,0.419,0.48,0.448,0.636,807
+Perovskite,sintering_temperature_C,Claude Fable 5.1,0.564,0.575,0.569,0.735,325
+Perovskite,synthesis_method,Claude Fable 5.1,0.554,0.66,0.603,0.88,897
+NFM,record,Llama-3.1-8B SFT,0.506,0.604,0.551,,
+NFM,phase,Llama-3.1-8B SFT,0.487,0.593,0.535,0.965,817
+NFM,space_group,Llama-3.1-8B SFT,0.481,0.601,0.535,0.969,802
+NFM,synthesis_method,Llama-3.1-8B SFT,0.464,0.561,0.508,0.926,815
+NFM,synthesis_temperature_C,Llama-3.1-8B SFT,0.457,0.572,0.508,0.929,760
+NFM,precursors,Llama-3.1-8B SFT,0.404,0.489,0.443,0.805,766
+NFM,record,Llama-3.1-70B SFT,0.798,0.631,0.705,,
+NFM,phase,Llama-3.1-70B SFT,0.769,0.615,0.683,0.957,854
+NFM,space_group,Llama-3.1-70B SFT,0.756,0.627,0.686,0.968,837
+NFM,synthesis_method,Llama-3.1-70B SFT,0.739,0.589,0.656,0.932,852
+NFM,synthesis_temperature_C,Llama-3.1-70B SFT,0.74,0.602,0.664,0.935,795
+NFM,precursors,Llama-3.1-70B SFT,0.614,0.489,0.545,0.769,802
+NFM,record,Qwen3.8-27B SFT,0.659,0.631,0.645,,
+NFM,phase,Qwen3.8-27B SFT,0.625,0.605,0.615,0.957,840
+NFM,space_group,Qwen3.8-27B SFT,0.618,0.622,0.62,0.956,840
+NFM,synthesis_method,Qwen3.8-27B SFT,0.671,0.586,0.626,0.929,850
+NFM,synthesis_temperature_C,Qwen3.8-27B SFT,0.686,0.588,0.633,0.921,788
+NFM,precursors,Qwen3.8-27B SFT,0.594,0.498,0.542,0.785,800
+NFM,record,Llama-3.1-8B zero-shot,0.326,0.502,0.395,,
+NFM,phase,Llama-3.1-8B zero-shot,0.302,0.474,0.369,0.935,674
+NFM,space_group,Llama-3.1-8B zero-shot,0.298,0.481,0.368,0.942,660
+NFM,synthesis_method,Llama-3.1-8B zero-shot,0.29,0.445,0.351,0.882,679
+NFM,synthesis_temperature_C,Llama-3.1-8B zero-shot,0.293,0.457,0.357,0.887,636
+NFM,precursors,Llama-3.1-8B zero-shot,0.244,0.382,0.298,0.759,635
+NFM,record,Llama-3.1-70B zero-shot,0.597,0.634,0.615,,
+NFM,phase,Llama-3.1-70B zero-shot,0.568,0.611,0.589,0.959,847
+NFM,space_group,Llama-3.1-70B zero-shot,0.55,0.565,0.557,0.873,836
+NFM,synthesis_method,Llama-3.1-70B zero-shot,0.532,0.556,0.544,0.874,857
+NFM,synthesis_temperature_C,Llama-3.1-70B zero-shot,0.569,0.592,0.581,0.921,794
+NFM,precursors,Llama-3.1-70B zero-shot,0.459,0.462,0.461,0.733,795
+NFM,record,Qwen3.8-27B zero-shot,0.789,0.657,0.717,,
+NFM,phase,Qwen3.8-27B zero-shot,0.745,0.623,0.678,0.954,867
+NFM,space_group,Qwen3.8-27B zero-shot,0.768,0.564,0.651,0.845,863
+NFM,synthesis_method,Qwen3.8-27B zero-shot,0.712,0.588,0.644,0.896,884
+NFM,synthesis_temperature_C,Qwen3.8-27B zero-shot,0.792,0.609,0.689,0.913,824
+NFM,precursors,Qwen3.8-27B zero-shot,0.661,0.5,0.57,0.764,826
+NFM,record,Claude Opus 5.5,0.645,0.797,0.713,,
+NFM,phase,Claude Opus 5.5,0.634,0.749,0.687,0.942,1056
+NFM,space_group,Claude Opus 5.5,0.693,0.621,0.655,0.769,1043
+NFM,synthesis_method,Claude Opus 5.5,0.596,0.716,0.65,0.898,1074
+NFM,synthesis_temperature_C,Claude Opus 5.5,0.643,0.743,0.689,0.928,988
+NFM,precursors,Claude Opus 5.5,0.545,0.622,0.581,0.779,1006
+NFM,record,Claude Fable 5.1,0.639,0.789,0.706,,
+NFM,phase,Claude Fable 5.1,0.621,0.752,0.68,0.955,1045
+NFM,space_group,Claude Fable 5.1,0.657,0.63,0.643,0.79,1031
+NFM,synthesis_method,Claude Fable 5.1,0.589,0.712,0.645,0.902,1063
+NFM,synthesis_temperature_C,Claude Fable 5.1,0.651,0.754,0.699,0.939,992
+NFM,precursors,Claude Fable 5.1,0.522,0.594,0.556,0.751,998

@@ -1,0 +1,10 @@
+dataset,papers,split
+HEA,239,train
+HEA,13,val
+HEA,64,test
+Perovskite,1514,train
+Perovskite,80,val
+Perovskite,401,test
+NFM,1317,train
+NFM,69,val
+NFM,347,test

@@ -1,0 +1,23 @@
+label_set,model,mode,macro_f1,field_precision,field_recall,test_papers
+NFM,Llama-3.1-8B zero-shot,zero-shot,0.3485,0.2852,0.448,347
+NFM,Llama-3.1-8B SFT,SFT,0.5056,0.4586,0.5633,347
+NFM,Llama-3.1-70B zero-shot,zero-shot,0.5462,0.5356,0.5574,347
+NFM,Llama-3.1-70B SFT,SFT,0.6467,0.7236,0.5846,347
+NFM,Qwen3.8-27B zero-shot,zero-shot,0.6463,0.7356,0.577,347
+NFM,Qwen3.8-27B SFT,SFT,0.6072,0.6388,0.58,347
+NFM,Claude Fable 5.1,zero-shot,0.6446,0.6081,0.6884,347
+NFM,Nemotron-3-Ultra,zero-shot,0.6464,0.6635,0.6304,347
+NFM,Mistral-Large-3,zero-shot,0.6334,0.5974,0.6744,340
+NFM,gpt-oss-120b,zero-shot,0.6033,0.6376,0.573,347
+NFM,Claude Opus 5.5,zero-shot,0.6525,0.6222,0.6901,347
+Enhanced NFM,Llama-3.1-8B zero-shot,zero-shot,0.5705,0.6111,0.535,157
+Enhanced NFM,Llama-3.1-8B SFT,SFT,0.6672,0.7447,0.6044,157
+Enhanced NFM,Llama-3.1-70B zero-shot,zero-shot,0.6615,0.6538,0.6695,157
+Enhanced NFM,Llama-3.1-70B SFT,SFT,0.7359,0.8135,0.6718,157
+Enhanced NFM,Qwen3.8-27B zero-shot,zero-shot,0.7012,0.6847,0.7187,157
+Enhanced NFM,Qwen3.8-27B SFT,SFT,0.747,0.8355,0.6755,157
+Enhanced NFM,Claude Fable 5.1,zero-shot,0.7166,0.6366,0.8206,157
+Enhanced NFM,Nemotron-3-Ultra,zero-shot,0.7647,0.7421,0.7889,157
+Enhanced NFM,Mistral-Large-3,zero-shot,0.7205,0.6508,0.8081,152
+Enhanced NFM,gpt-oss-120b,zero-shot,0.6749,0.6566,0.6944,157
+Enhanced NFM,Claude Opus 5.5,zero-shot,0.7387,0.6692,0.8261,157

@@ -1,0 +1,9 @@
+work/
+results/
+runs/
+fulltext/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+figures/*/*.png
+figures/*/*.pdf

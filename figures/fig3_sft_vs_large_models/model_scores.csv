@@ -1,0 +1,25 @@
+dataset,model,group,macro_f1,field_precision,field_recall,record_precision,record_recall
+HEA,Llama-3.1-8B SFT,fine-tuned,0.657,0.714,0.612,0.817,0.73
+HEA,Llama-3.1-70B SFT,fine-tuned,0.699,0.692,0.707,0.804,0.847
+HEA,Qwen3.8-27B SFT,fine-tuned,0.762,0.825,0.709,0.928,0.82
+HEA,Nemotron-3-Ultra,large zero-shot,0.534,0.439,0.681,0.525,0.82
+HEA,Mistral-Large-3,large zero-shot,0.404,0.304,0.603,0.382,0.831
+HEA,gpt-oss-120b,large zero-shot,0.524,0.416,0.707,0.5,0.841
+HEA,Claude Opus 5.5,Claude,0.514,0.394,0.743,0.45,0.889
+HEA,Claude Fable 5.1,Claude,0.513,0.396,0.73,0.461,0.878
+Perovskite,Llama-3.1-8B SFT,fine-tuned,0.387,0.356,0.424,0.454,0.562
+Perovskite,Llama-3.1-70B SFT,fine-tuned,0.54,0.562,0.519,0.694,0.647
+Perovskite,Qwen3.8-27B SFT,fine-tuned,0.516,0.58,0.465,0.713,0.593
+Perovskite,Nemotron-3-Ultra,large zero-shot,0.49,0.462,0.523,0.632,0.674
+Perovskite,Mistral-Large-3,large zero-shot,0.484,0.485,0.487,0.617,0.684
+Perovskite,gpt-oss-120b,large zero-shot,0.485,0.483,0.488,0.636,0.623
+Perovskite,Claude Opus 5.5,Claude,0.512,0.48,0.552,0.591,0.752
+Perovskite,Claude Fable 5.1,Claude,0.527,0.493,0.568,0.601,0.753
+NFM,Llama-3.1-8B SFT,fine-tuned,0.506,0.459,0.563,0.506,0.604
+NFM,Llama-3.1-70B SFT,fine-tuned,0.647,0.724,0.585,0.798,0.631
+NFM,Qwen3.8-27B SFT,fine-tuned,0.607,0.639,0.58,0.659,0.631
+NFM,Nemotron-3-Ultra,large zero-shot,0.646,0.664,0.63,0.726,0.698
+NFM,Mistral-Large-3,large zero-shot,0.633,0.597,0.674,0.64,0.758
+NFM,gpt-oss-120b,large zero-shot,0.603,0.638,0.573,0.721,0.667
+NFM,Claude Opus 5.5,Claude,0.652,0.622,0.69,0.645,0.797
+NFM,Claude Fable 5.1,Claude,0.645,0.608,0.688,0.639,0.789
